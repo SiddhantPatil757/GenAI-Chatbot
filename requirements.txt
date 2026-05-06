@@ -1,0 +1,5 @@
+flask
+transformers     # labriry use in nlp and llm hugging face lab we use the build dataset it trasformer lab
+torch           # deep learing framework use of AI ML model
+
+
